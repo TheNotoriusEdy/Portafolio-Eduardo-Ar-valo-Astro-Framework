@@ -1,0 +1,25 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Hero from "../components/Hero.astro";
+import ProjectsCarousel from "../components/ProjectsCarousel.astro";
+import Education from "../components/Education.astro";
+import TechCarousel from "../components/TechCarousel.astro";
+---
+
+<Layout title="Eduardo Arévalo | Software Developer">
+	<main>
+		<Hero />
+		<ProjectsCarousel />
+		<Education />
+		<TechCarousel />
+	</main>
+</Layout>
+
+<style>
+	main {
+		width: 100%;
+		color: white;
+		font-size: 20px;
+		line-height: 1.6;
+	}
+</style>

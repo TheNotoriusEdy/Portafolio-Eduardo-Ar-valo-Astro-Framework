@@ -1,0 +1,182 @@
+---
+
+---
+
+<section id="proyectos" class="py-24 relative">
+    <div class="container mx-auto px-4">
+        <div class="flex justify-between items-end mb-12">
+            <div>
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">
+                    Proyectos <span class="text-teal-400">Destacados</span>
+                </h2>
+                <p class="text-slate-400 text-lg">
+                    Una selección de lo que he construido recientemente.
+                </p>
+            </div>
+
+            <div class="hidden md:flex gap-2">
+                <button
+                    id="scroll-left"
+                    class="p-3 rounded-full border border-slate-700 hover:bg-slate-800 transition-colors"
+                >
+                    ←
+                </button>
+                <button
+                    id="scroll-right"
+                    class="p-3 rounded-full border border-slate-700 hover:bg-slate-800 transition-colors"
+                >
+                    →
+                </button>
+            </div>
+        </div>
+
+        <!-- Carousel Track -->
+        <div
+            id="carousel-track"
+            class="flex gap-8 overflow-x-auto pb-8 snap-x snap-mandatory scrollbar-hide"
+        >
+            <!-- Card 1 -->
+            <article
+                class="min-w-[85vw] md:min-w-[450px] snap-center bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden group hover:border-teal-500/50 transition-colors duration-300"
+            >
+                <div class="h-64 bg-slate-800 overflow-hidden relative">
+                    <!-- Placeholder Image Gradient -->
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-indigo-500 to-purple-600 group-hover:scale-105 transition-transform duration-500"
+                    >
+                    </div>
+                </div>
+                <div class="p-8">
+                    <div class="flex gap-2 mb-4">
+                        <span
+                            class="px-3 py-1 bg-slate-800 rounded-full text-xs font-medium text-teal-400"
+                            >React</span
+                        >
+                        <span
+                            class="px-3 py-1 bg-slate-800 rounded-full text-xs font-medium text-teal-400"
+                            >Node.js</span
+                        >
+                    </div>
+                    <h3
+                        class="text-2xl font-bold mb-3 group-hover:text-teal-400 transition-colors"
+                    >
+                        E-Commerce Platform
+                    </h3>
+                    <p class="text-slate-400 mb-6 leading-relaxed">
+                        Plataforma robusta con gestión de inventario, pasarela
+                        de pagos integrada y panel de administración en tiempo
+                        real.
+                    </p>
+                    <a
+                        href="#"
+                        class="inline-flex items-center text-sm font-bold text-white uppercase tracking-wider hover:gap-2 transition-all"
+                    >
+                        Ver Proyecto <span>→</span>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article
+                class="min-w-[85vw] md:min-w-[450px] snap-center bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden group hover:border-teal-500/50 transition-colors duration-300"
+            >
+                <div class="h-64 bg-slate-800 overflow-hidden relative">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-teal-500 to-emerald-600 group-hover:scale-105 transition-transform duration-500"
+                    >
+                    </div>
+                </div>
+                <div class="p-8">
+                    <div class="flex gap-2 mb-4">
+                        <span
+                            class="px-3 py-1 bg-slate-800 rounded-full text-xs font-medium text-teal-400"
+                            >Vue</span
+                        >
+                        <span
+                            class="px-3 py-1 bg-slate-800 rounded-full text-xs font-medium text-teal-400"
+                            >Firebase</span
+                        >
+                    </div>
+                    <h3
+                        class="text-2xl font-bold mb-3 group-hover:text-teal-400 transition-colors"
+                    >
+                        Task Manager App
+                    </h3>
+                    <p class="text-slate-400 mb-6 leading-relaxed">
+                        Aplicación de productividad estilo Kanban con soporte
+                        colaborativo en tiempo real y modo oscuro.
+                    </p>
+                    <a
+                        href="#"
+                        class="inline-flex items-center text-sm font-bold text-white uppercase tracking-wider hover:gap-2 transition-all"
+                    >
+                        Ver Proyecto <span>→</span>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article
+                class="min-w-[85vw] md:min-w-[450px] snap-center bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden group hover:border-teal-500/50 transition-colors duration-300"
+            >
+                <div class="h-64 bg-slate-800 overflow-hidden relative">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-orange-500 to-red-600 group-hover:scale-105 transition-transform duration-500"
+                    >
+                    </div>
+                </div>
+                <div class="p-8">
+                    <div class="flex gap-2 mb-4">
+                        <span
+                            class="px-3 py-1 bg-slate-800 rounded-full text-xs font-medium text-teal-400"
+                            >HTML</span
+                        >
+                        <span
+                            class="px-3 py-1 bg-slate-800 rounded-full text-xs font-medium text-teal-400"
+                            >Tailwind</span
+                        >
+                    </div>
+                    <h3
+                        class="text-2xl font-bold mb-3 group-hover:text-teal-400 transition-colors"
+                    >
+                        Portfolio V1
+                    </h3>
+                    <p class="text-slate-400 mb-6 leading-relaxed">
+                        Mi primer portafolio personal enfocado en buenas
+                        prácticas de semántica web y accesibilidad.
+                    </p>
+                    <a
+                        href="#"
+                        class="inline-flex items-center text-sm font-bold text-white uppercase tracking-wider hover:gap-2 transition-all"
+                    >
+                        Ver Proyecto <span>→</span>
+                    </a>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<script>
+    const track = document.getElementById("carousel-track");
+    const leftBtn = document.getElementById("scroll-left");
+    const rightBtn = document.getElementById("scroll-right");
+
+    leftBtn?.addEventListener("click", () => {
+        track?.scrollBy({ left: -400, behavior: "smooth" });
+    });
+
+    rightBtn?.addEventListener("click", () => {
+        track?.scrollBy({ left: 400, behavior: "smooth" });
+    });
+</script>
+
+<style>
+    .scrollbar-hide::-webkit-scrollbar {
+        display: none;
+    }
+    .scrollbar-hide {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+</style>

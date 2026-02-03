@@ -1,0 +1,106 @@
+---
+const techs = [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Astro",
+    "Tailwind",
+    "Node.js",
+    "Git",
+    "Docker",
+    "MongoDB",
+];
+---
+
+<section
+    id="tech"
+    class="py-20 overflow-hidden bg-slate-950 border-y border-slate-900"
+>
+    <div class="relative flex overflow-x-hidden group">
+        <div
+            class="py-12 animate-marquee whitespace-nowrap flex gap-12 text-4xl font-bold text-slate-700 select-none"
+        >
+            {
+                techs.map((tech) => (
+                    <span class="group-hover:text-teal-500 transition-colors duration-300 cursor-default">
+                        {tech}
+                    </span>
+                ))
+            }
+            {
+                techs.map((tech) => (
+                    <span class="group-hover:text-teal-500 transition-colors duration-300 cursor-default">
+                        {tech}
+                    </span>
+                ))
+            }
+            {
+                techs.map((tech) => (
+                    <span class="group-hover:text-teal-500 transition-colors duration-300 cursor-default">
+                        {tech}
+                    </span>
+                ))
+            }
+        </div>
+
+        <div
+            class="absolute top-0 animate-marquee2 whitespace-nowrap flex gap-12 text-4xl font-bold text-slate-700 select-none py-12"
+        >
+            {
+                techs.map((tech) => (
+                    <span class="group-hover:text-teal-500 transition-colors duration-300 cursor-default">
+                        {tech}
+                    </span>
+                ))
+            }
+            {
+                techs.map((tech) => (
+                    <span class="group-hover:text-teal-500 transition-colors duration-300 cursor-default">
+                        {tech}
+                    </span>
+                ))
+            }
+            {
+                techs.map((tech) => (
+                    <span class="group-hover:text-teal-500 transition-colors duration-300 cursor-default">
+                        {tech}
+                    </span>
+                ))
+            }
+        </div>
+    </div>
+</section>
+
+<style>
+    @tailwind base;
+    @tailwind components;
+    @tailwind utilities;
+
+    @layer utilities {
+        .animate-marquee {
+            animation: marquee 25s linear infinite;
+        }
+        .animate-marquee2 {
+            animation: marquee2 25s linear infinite;
+        }
+    }
+
+    @keyframes marquee {
+        0% {
+            transform: translateX(0%);
+        }
+        100% {
+            transform: translateX(-100%);
+        }
+    }
+    @keyframes marquee2 {
+        0% {
+            transform: translateX(100%);
+        }
+        100% {
+            transform: translateX(0%);
+        }
+    }
+</style>
